@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038271203363",
+    "project_id": "fintracker-system",
+    "storage_bucket": "fintracker-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038271203363:android:687275bb145db64e00c996",
+        "android_client_info": {
+          "package_name": "com.capivarapps.fintracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs8Ciz1ZfqshSWEJOfXtqPUkqe2Y95rY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
